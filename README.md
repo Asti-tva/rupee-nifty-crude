@@ -13,7 +13,8 @@ Empirical analysis and interactive Investment Committee dashboard examining 10+ 
 │   ├── clean_align.py                      # Step 1b: Audit quality, inner-join common days, derive Brent_INR
 │   ├── build_returns.py                    # Step 2: Build daily/weekly/monthly/annual returns & Excel workbook
 │   ├── analyze.py                          # Step 3: Correlations, rolling windows, lead-lag, Granger, betas, regimes
-│   └── ai_components.py                    # Step 4: Verified macro event timeline & OOS ML stress/regime models
+│   ├── ai_components.py                    # Step 4: Verified macro event timeline & OOS ML stress/regime models
+│   └── export_deliverables.py              # Step 6: Generate 1-page PDF brief, AI note PDF & 9-slide PPTX deck
 ├── data/
 │   ├── data_dictionary.csv                 # Complete field-level metadata & derivations
 │   ├── raw/                                # Raw downloaded CSVs (BZ=F, INR=X, ^NSEI, ^CRSLDX)
@@ -24,9 +25,9 @@ Empirical analysis and interactive Investment Committee dashboard examining 10+ 
 │       ├── returns_{daily,weekly,monthly,annual}.csv
 │       └── analysis/                       # Statistical outputs, events timeline & OOS ML results
 └── docs/
-    ├── one_page_insight_brief.md           # Executive 1-page IC brief
-    ├── ai_usage_note.md                    # AI tools, approach & verification checks
-    └── presentation_10min.md               # 9-slide 10-minute presentation & Q&A cheat sheet
+    ├── One_Page_Insight_Brief.pdf          # Executive 1-page IC brief (PDF)
+    ├── AI_Usage_Note.pdf                   # AI tools, approach & verification checks (PDF)
+    └── Crude_Rupee_Nifty_Presentation.pptx # 9-slide 10-minute presentation with charts & speaker notes
 ```
 
 ## Reproducing & Running on Any PC (Windows / macOS / Linux)
