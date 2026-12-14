@@ -1,0 +1,106 @@
+{
+  "split": {
+    "train_start": "2016-07-01",
+    "train_end": "2022-12-30",
+    "train_weeks": 340,
+    "test_start": "2023-01-06",
+    "test_end": "2026-12-11",
+    "test_weeks": 206
+  },
+  "test_a_direction": {
+    "naive_always_up_acc": 0.5728,
+    "test_up_rate": 0.5728,
+    "logreg_macro_eq": {
+      "accuracy": 0.5728,
+      "balanced_accuracy": 0.5029,
+      "roc_auc": 0.4376,
+      "pr_auc": 0.5314,
+      "f1": 0.725
+    },
+    "rf_macro_eq": {
+      "accuracy": 0.5728,
+      "balanced_accuracy": 0.5058,
+      "roc_auc": 0.5171,
+      "pr_auc": 0.6237,
+      "f1": 0.7215
+    }
+  },
+  "test_b_stress_regime": {
+    "train_stress_vol_threshold_ann": 0.153,
+    "train_stress_rate": 0.3294,
+    "test_stress_rate": 0.1699,
+    "baseline_equity_vol_only_logreg": {
+      "accuracy": 0.7476,
+      "balanced_accuracy": 0.6434,
+      "roc_auc": 0.7317,
+      "pr_auc": 0.3886,
+      "f1": 0.3953
+    },
+    "macro_plus_equity_logreg": {
+      "accuracy": 0.6748,
+      "balanced_accuracy": 0.5996,
+      "roc_auc": 0.7076,
+      "pr_auc": 0.3434,
+      "f1": 0.3366
+    },
+    "macro_plus_equity_rf": {
+      "accuracy": 0.7379,
+      "balanced_accuracy": 0.683,
+      "roc_auc": 0.7166,
+      "pr_auc": 0.3305,
+      "f1": 0.4375
+    },
+    "rf_top_features": [
+      {
+        "feature": "lag1_nifty50",
+        "importance": 0.231
+      },
+      {
+        "feature": "roll4w_realized_vol",
+        "importance": 0.1801
+      },
+      {
+        "feature": "roll4w_nifty50",
+        "importance": 0.1388
+      },
+      {
+        "feature": "roll12w_nifty_vol",
+        "importance": 0.1141
+      },
+      {
+        "feature": "roll12w_brent_vol",
+        "importance": 0.1011
+      },
+      {
+        "feature": "roll12w_usdinr_vol",
+        "importance": 0.0486
+      }
+    ]
+  },
+  "test_c_gmm_oos_regimes": [
+    {
+      "regime": "Calm Macro Regime",
+      "oos_weeks": 147,
+      "actual_stress_rate_pct": 14.3,
+      "mean_next_week_n50_vol_ann_pct": 10.81,
+      "mean_next_week_n50_ret_pct": 0.231,
+      "corr_lag1_brent_next_n50": -0.0157
+    },
+    {
+      "regime": "Transition / Elevated FX-Oil",
+      "oos_weeks": 53,
+      "actual_stress_rate_pct": 22.6,
+      "mean_next_week_n50_vol_ann_pct": 12.12,
+      "mean_next_week_n50_ret_pct": 0.124,
+      "corr_lag1_brent_next_n50": -0.2316
+    },
+    {
+      "regime": "High Macro Volatility Regime",
+      "oos_weeks": 6,
+      "actual_stress_rate_pct": 33.3,
+      "mean_next_week_n50_vol_ann_pct": 12.08,
+      "mean_next_week_n50_ret_pct": -0.759,
+      "corr_lag1_brent_next_n50": 0.8307
+    }
+  ]
+}

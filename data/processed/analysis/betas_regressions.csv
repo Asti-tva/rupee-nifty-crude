@@ -1,0 +1,37 @@
+frequency,spec,equity,regressor,beta,hac_se,t_stat,p_value,r2,n_obs
+daily,nifty50 ~ brent_usd,nifty50,brent_usd,0.0216,0.0207,1.044,0.296561,0.0031,2553
+daily,nifty50 ~ usdinr,nifty50,usdinr,-0.3816,0.0854,-4.468,8e-06,0.0208,2553
+daily,nifty50 ~ brent_inr,nifty50,brent_inr,0.0129,0.021,0.615,0.538292,0.0012,2553
+daily,nifty50 ~ brent_usd + usdinr,nifty50,brent_usd (multi),0.0251,0.0196,1.276,0.201966,0.025,2553
+daily,nifty50 ~ brent_usd + usdinr,nifty50,usdinr (multi),-0.3919,0.0836,-4.686,3e-06,0.025,2553
+daily,nifty500 ~ brent_usd,nifty500,brent_usd,0.0177,0.0198,0.893,0.372073,0.0021,2553
+daily,nifty500 ~ usdinr,nifty500,usdinr,-0.3762,0.0807,-4.66,3e-06,0.0203,2553
+daily,nifty500 ~ brent_inr,nifty500,brent_inr,0.0093,0.02,0.463,0.643497,0.0006,2553
+daily,nifty500 ~ brent_usd + usdinr,nifty500,brent_usd (multi),0.0211,0.0189,1.118,0.263742,0.0232,2553
+daily,nifty500 ~ brent_usd + usdinr,nifty500,usdinr (multi),-0.3849,0.0791,-4.864,1e-06,0.0232,2553
+weekly,nifty50 ~ brent_usd,nifty50,brent_usd,0.0158,0.0416,0.379,0.704412,0.0017,558
+weekly,nifty50 ~ usdinr,nifty50,usdinr,-1.0894,0.1358,-8.02,0.0,0.1266,558
+weekly,nifty50 ~ brent_inr,nifty50,brent_inr,-0.0013,0.0404,-0.032,0.974408,0.0,558
+weekly,nifty50 ~ brent_usd + usdinr,nifty50,brent_usd (multi),0.0317,0.0351,0.903,0.366621,0.1333,558
+weekly,nifty50 ~ brent_usd + usdinr,nifty50,usdinr (multi),-1.1179,0.1425,-7.844,0.0,0.1333,558
+weekly,nifty500 ~ brent_usd,nifty500,brent_usd,0.0196,0.0415,0.471,0.637335,0.0025,558
+weekly,nifty500 ~ usdinr,nifty500,usdinr,-1.0652,0.1316,-8.097,0.0,0.1161,558
+weekly,nifty500 ~ brent_inr,nifty500,brent_inr,0.0027,0.0401,0.067,0.94697,0.0,558
+weekly,nifty500 ~ brent_usd + usdinr,nifty500,brent_usd (multi),0.0351,0.0356,0.988,0.323277,0.124,558
+weekly,nifty500 ~ brent_usd + usdinr,nifty500,usdinr (multi),-1.0969,0.14,-7.837,0.0,0.124,558
+monthly,nifty50 ~ brent_usd,nifty50,brent_usd,0.0984,0.0979,1.005,0.314667,0.0648,128
+monthly,nifty50 ~ usdinr,nifty50,usdinr,-1.8172,0.4667,-3.893,9.9e-05,0.2703,128
+monthly,nifty50 ~ brent_inr,nifty50,brent_inr,0.0743,0.1002,0.742,0.458178,0.0379,128
+monthly,nifty50 ~ brent_usd + usdinr,nifty50,brent_usd (multi),0.1099,0.0575,1.912,0.055848,0.3508,128
+monthly,nifty50 ~ brent_usd + usdinr,nifty50,usdinr (multi),-1.8724,0.3653,-5.126,0.0,0.3508,128
+monthly,nifty500 ~ brent_usd,nifty500,brent_usd,0.0988,0.103,0.96,0.337198,0.0602,128
+monthly,nifty500 ~ usdinr,nifty500,usdinr,-1.8562,0.492,-3.773,0.000161,0.26,128
+monthly,nifty500 ~ brent_inr,nifty500,brent_inr,0.0743,0.105,0.708,0.479208,0.0348,128
+monthly,nifty500 ~ brent_usd + usdinr,nifty500,brent_usd (multi),0.1106,0.062,1.783,0.074566,0.3351,128
+monthly,nifty500 ~ brent_usd + usdinr,nifty500,usdinr (multi),-1.9117,0.3864,-4.948,1e-06,0.3351,128
+daily_lag1,nifty50[t] ~ brent_usd[t-1],nifty50,brent_usd_lag1,0.0205,0.0189,1.084,0.278515,0.0028,2552
+daily_lag1,nifty50[t] ~ usdinr[t-1],nifty50,usdinr_lag1,0.1817,0.1019,1.784,0.074458,0.0047,2552
+daily_lag1,nifty50[t] ~ brent_inr[t-1],nifty50,brent_inr_lag1,0.0235,0.0191,1.231,0.218217,0.0038,2552
+daily_lag1,nifty500[t] ~ brent_usd[t-1],nifty500,brent_usd_lag1,0.0191,0.0174,1.101,0.270699,0.0024,2552
+daily_lag1,nifty500[t] ~ usdinr[t-1],nifty500,usdinr_lag1,0.1565,0.0922,1.697,0.089791,0.0035,2552
+daily_lag1,nifty500[t] ~ brent_inr[t-1],nifty500,brent_inr_lag1,0.0217,0.0174,1.244,0.213626,0.0032,2552

@@ -1,0 +1,32 @@
+{
+  "nifty50_vs_brent_usd": {
+    "inner_join_r": 0.0558,
+    "nse_ffill_r": 0.0595,
+    "diff": -0.0037
+  },
+  "nifty50_vs_usdinr": {
+    "inner_join_r": -0.1442,
+    "nse_ffill_r": -0.1383,
+    "diff": -0.0059
+  },
+  "nifty50_vs_brent_inr": {
+    "inner_join_r": 0.0341,
+    "nse_ffill_r": 0.0386,
+    "diff": -0.0045
+  },
+  "nifty500_vs_brent_usd": {
+    "inner_join_r": 0.0457,
+    "nse_ffill_r": 0.0498,
+    "diff": -0.0041
+  },
+  "nifty500_vs_usdinr": {
+    "inner_join_r": -0.1423,
+    "nse_ffill_r": -0.135,
+    "diff": -0.0073
+  },
+  "nifty500_vs_brent_inr": {
+    "inner_join_r": 0.0244,
+    "nse_ffill_r": 0.0295,
+    "diff": -0.0051
+  }
+}
